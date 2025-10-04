@@ -12,6 +12,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.aaron.boogleplay.ui.theme.BooglePlayTheme
+import com.aaron.boogleplay.ui.view.BoogleView
 import com.aaron.boogleplay.ui.view.GameCard
 
 class MainActivity : ComponentActivity() {
@@ -20,7 +21,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             BooglePlayTheme {
-
+                BoogleView()
 //                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 //                    Greeting(
 //                        name = "Android",
